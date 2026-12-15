@@ -1,0 +1,13 @@
+{
+  "name": "contabilita-doppia-e2e",
+  "private": true,
+  "version": "0.1.0",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "playwright": "^1.45.0"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "install-browsers": "playwright install chromium"
+  }
+}
